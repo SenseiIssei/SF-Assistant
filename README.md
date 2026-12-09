@@ -100,6 +100,11 @@ Your settings are stored per character and server automatically (after using “
 - Rate limiting: Manual full-server crawls are limited by S&F rate-limiting. Automation features remain available and recommended.
 - Logs: The app uses log4rs; if you report issues, please share logs from your session if available.
 
+## Support
+
+SF Assistant is free. If it's useful to you, you can buy me a coffee on [Ko-fi](https://ko-fi.com/senseiissei).
+The author of the original Scrapbook Helper has a Ko-fi too, linked under Credits.
+
 ## License
 
 This project is licensed under the MIT License. See `LICENSE` for details.
